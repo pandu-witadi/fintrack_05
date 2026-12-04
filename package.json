@@ -1,0 +1,22 @@
+{
+    "name": "fintrack-00-skeleton",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "workspaces": [
+        "backend_fastify",
+        "frontend"
+    ],
+    "scripts": {
+        "build:frontend": "cd frontend && npm run build",
+        "build:backend": "cd backend_fastify && npm run build",
+        "build": "npm run build:frontend && npm run build:backend",
+        "dev:frontend": "cd frontend && npm run dev",
+        "dev:backend": "cd backend_fastify && npm run dev",
+        "dev": "npm-run-all --parallel dev:*",
+        "start": "cd backend_fastify && npm start"
+    },
+    "devDependencies": {
+        "npm-run-all": "^4.1.5"
+    }
+}
