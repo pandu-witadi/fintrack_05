@@ -1,6 +1,6 @@
 import Fastify from 'fastify';
 import app from './app.js';
-import { config } from './config/config.js';
+import { config } from './config.js';
 
 const server = Fastify({
     logger: false,

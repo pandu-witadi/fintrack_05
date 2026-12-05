@@ -4,8 +4,8 @@ import {
     FastifyPluginOptions,
 } from 'fastify';
 import healthRoute from './features/health/health.routes.js';
-import db from './config/db.js';
-import { config } from './config/config.js';
+import db from './db.js';
+import { config } from './config.js';
 import fastifyStatic from '@fastify/static';
 import mongoose from 'mongoose';
 
